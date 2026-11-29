@@ -1,0 +1,26 @@
+ULTRON CLOUD BUILD SETUP
+
+This bundle contains:
+1. ULTRON_Android_Companion_Project.zip
+2. .github/workflows/build-apk.yml
+
+To use it:
+1. Create a NEW GitHub repository named ultron-android-app.
+2. Extract this setup ZIP on your tablet.
+3. In the new repository, upload BOTH:
+   - ULTRON_Android_Companion_Project.zip
+   - the .github/workflows/build-apk.yml file, preserving the .github/workflows folders.
+4. Commit the files to the main branch.
+5. Open the repository's Actions tab.
+6. Select "Build ULTRON Android APK", then "Run workflow" if it hasn't started automatically.
+7. Wait for the workflow to finish successfully.
+8. Open the completed workflow run, scroll to Artifacts, and download ULTRON-Android-APK.
+9. Open the downloaded artifact ZIP and install app-debug.apk.
+
+No Roblox password, OAuth secret, or signing key is needed for this debug build.
+This produces a debug APK for personal testing, not a Play Store release.
+Android may ask you to allow installation from your browser or file manager.
+Only install APKs you built or trust.
+
+If GitHub says the workflow file path is invalid, make sure the folders are exactly:
+.github/workflows/build-apk.yml
